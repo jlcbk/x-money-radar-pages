@@ -1,5 +1,29 @@
 [
   {
+    "filename": "2026-12-14_daily_trend_report.md",
+    "date": "2026-12-14",
+    "category": "report",
+    "label": "2026-12-14 每日赚钱趋势深度报告",
+    "order": 1,
+    "url": "./content/2026-12-14_daily_trend_report.md"
+  },
+  {
+    "filename": "2026-12-14_zh.md",
+    "date": "2026-12-14",
+    "category": "zh",
+    "label": "2026-12-14 中文推圈原始采集",
+    "order": 3,
+    "url": "./content/2026-12-14_zh.md"
+  },
+  {
+    "filename": "2026-12-14_en.md",
+    "date": "2026-12-14",
+    "category": "en",
+    "label": "2026-12-14 英文推圈原始采集",
+    "order": 4,
+    "url": "./content/2026-12-14_en.md"
+  },
+  {
     "filename": "2026-12-13_daily_trend_report.md",
     "date": "2026-12-13",
     "category": "report",
